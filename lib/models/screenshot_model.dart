@@ -5,6 +5,6 @@ class ScreenshotModel {
   ScreenshotModel(this.id, this.image);
 
   ScreenshotModel.fromJson(Map<String, dynamic> json)
-    : id = json['id'],
-      image = json['image'];
+      : id = json['id'] ?? 0,
+        image = json['image'] ?? '';
 }

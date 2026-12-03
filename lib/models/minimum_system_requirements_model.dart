@@ -6,17 +6,17 @@ class MinimumSystemRequirementsModel {
   final String storage;
 
   MinimumSystemRequirementsModel(
-    this.os,
-    this.processor,
-    this.memory,
-    this.graphics,
-    this.storage,
-  );
+      this.os,
+      this.processor,
+      this.memory,
+      this.graphics,
+      this.storage,
+      );
 
   MinimumSystemRequirementsModel.fromJson(Map<String, dynamic> json)
-    : os = json['os'],
-      processor = json['processor'],
-      memory = json['memory'],
-      graphics = json['graphics'],
-      storage = json['storage'];
+      : os = json['os'] ?? 'Não informado',
+        processor = json['processor'] ?? 'Não informado',
+        memory = json['memory'] ?? 'Não informado',
+        graphics = json['graphics'] ?? 'Não informado',
+        storage = json['storage'] ?? 'Não informado';
 }

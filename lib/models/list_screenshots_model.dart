@@ -5,8 +5,8 @@ class ListScreenshotsModel {
 
   ListScreenshotsModel(this.listScreenshotsModel);
 
-  ListScreenshotsModel.fromJson(Map<String, dynamic> json)
-    : listScreenshotsModel = List.from(json.values)
-          .map((item) => ScreenshotModel.fromJson(item))
-          .toList();
+  ListScreenshotsModel.fromJson(List<dynamic>? json)
+      : listScreenshotsModel = json == null
+      ? []
+      : json.map((item) => ScreenshotModel.fromJson(item)).toList();
 }

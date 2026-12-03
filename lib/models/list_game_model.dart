@@ -5,8 +5,8 @@ class ListGamesModel {
 
   ListGamesModel(this.listGamesModel);
 
-  ListGamesModel.fromJson(Map<String, dynamic> json)
-    : listGamesModel = List.from(json.values)
-          .map((item) => GameModel.fromJson(item))
-          .toList();
+  ListGamesModel.fromJson(List<dynamic> json)
+      : listGamesModel = json
+      .map((item) => GameModel.fromJson(item))
+      .toList();
 }

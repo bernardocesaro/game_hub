@@ -1,0 +1,1 @@
+ C:\\Users\\bernardo_cesaro\\StudioProjects\\game_hub\\game_hub\\build\\web\\flutter_bootstrap.js C:\\Users\\bernardo_cesaro\\StudioProjects\\game_hub\\game_hub\\build\\web\\index.html:  C:\\Users\\bernardo_cesaro\\StudioProjects\\game_hub\\game_hub\\web\\index.html

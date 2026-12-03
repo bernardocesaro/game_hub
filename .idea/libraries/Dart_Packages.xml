@@ -61,7 +61,7 @@
         <entry key="flutter">
           <value>
             <list>
-              <option value="$PROJECT_DIR$/../../../../develop/flutter/packages/flutter/lib" />
+              <option value="$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter/lib" />
             </list>
           </value>
         </entry>
@@ -75,14 +75,14 @@
         <entry key="flutter_localizations">
           <value>
             <list>
-              <option value="$PROJECT_DIR$/../../../../develop/flutter/packages/flutter_localizations/lib" />
+              <option value="$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter_localizations/lib" />
             </list>
           </value>
         </entry>
         <entry key="flutter_test">
           <value>
             <list>
-              <option value="$PROJECT_DIR$/../../../../develop/flutter/packages/flutter_test/lib" />
+              <option value="$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter_test/lib" />
             </list>
           </value>
         </entry>
@@ -166,7 +166,7 @@
         <entry key="material_ui">
           <value>
             <list>
-              <option value="$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.11.1/lib" />
+              <option value="$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.12.0/lib" />
             </list>
           </value>
         </entry>
@@ -187,7 +187,7 @@
         <entry key="sky_engine">
           <value>
             <list>
-              <option value="$PROJECT_DIR$/../../../../develop/flutter/bin/cache/pkg/sky_engine/lib" />
+              <option value="$PROJECT_DIR$/../../../../../develop/flutter/bin/cache/pkg/sky_engine/lib" />
             </list>
           </value>
         </entry>
@@ -284,7 +284,7 @@
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/listen-1.0.1/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/matcher-0.12.20/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/material_color_utilities-0.13.0/lib" />
-      <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.11.1/lib" />
+      <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.12.0/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/meta-1.19.0/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/path-1.9.1/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/source_span-1.10.2/lib" />
@@ -297,10 +297,10 @@
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/vector_math-2.4.4/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/vm_service-15.4.0/lib" />
       <root url="file://$USER_HOME$/AppData/Local/Pub/Cache/hosted/pub.dev/web-1.1.2/lib" />
-      <root url="file://$PROJECT_DIR$/../../../../develop/flutter/bin/cache/pkg/sky_engine/lib" />
-      <root url="file://$PROJECT_DIR$/../../../../develop/flutter/packages/flutter/lib" />
-      <root url="file://$PROJECT_DIR$/../../../../develop/flutter/packages/flutter_localizations/lib" />
-      <root url="file://$PROJECT_DIR$/../../../../develop/flutter/packages/flutter_test/lib" />
+      <root url="file://$PROJECT_DIR$/../../../../../develop/flutter/bin/cache/pkg/sky_engine/lib" />
+      <root url="file://$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter/lib" />
+      <root url="file://$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter_localizations/lib" />
+      <root url="file://$PROJECT_DIR$/../../../../../develop/flutter/packages/flutter_test/lib" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
